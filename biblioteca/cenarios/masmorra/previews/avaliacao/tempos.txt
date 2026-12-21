@@ -1,0 +1,14 @@
+v3_corredor_tochas 33.63
+v3_sala_bau 0.93
+v3_fuga 0.71
+v3_piso_cima 0.91
+v3_espetos_macro 0.59
+v3_pedra_frente 0.69
+v3_pedra_lateral 0.67
+v3_sala_fecha_cima 0.55
+v3_trava_macro 0.56
+v3_alavanca 0.53
+v3_dardos_lateral 0.59
+v3_tesouro_zoomout 1.25
+v3_saida 1.79
+entrada 1.19

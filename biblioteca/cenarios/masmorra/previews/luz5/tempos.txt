@@ -1,0 +1,17 @@
+v3_piso_cima 34.90
+v3_tesouro_zoomout 2.70
+v3_sala_bau 2.73
+sala_piso_falso 2.32
+salao_tesouro 3.11
+sala_bau 2.55
+entrada 4.44
+v3_saida 4.08
+trono_detalhe 1.38
+armazem_tesouro_menor 1.91
+trono_chefao 1.33
+sala_ritual 2.03
+forja_anao 1.35
+refeitorio_goblin 1.75
+cripta 1.42
+esgoto_gruta 2.14
+vestibulo 2.46

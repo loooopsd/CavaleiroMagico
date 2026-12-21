@@ -1,0 +1,18 @@
+{
+ "rua_sem_saida": [],
+ "prop_na_rua": [],
+ "prop_solto": [],
+ "props_sobrepostos": [],
+ "prop_dentro_de_casa": [],
+ "casa_na_rua": [],
+ "flutuando_ou_enterrado": [],
+ "resumo": {
+  "rua_sem_saida": 0,
+  "prop_na_rua": 0,
+  "prop_solto": 0,
+  "props_sobrepostos": 0,
+  "prop_dentro_de_casa": 0,
+  "casa_na_rua": 0,
+  "flutuando_ou_enterrado": 0
+ }
+}

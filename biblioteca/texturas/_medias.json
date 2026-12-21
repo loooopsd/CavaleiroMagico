@@ -1,0 +1,254 @@
+{
+ "aerial_grass_rock": {
+  "diff": "aerial_grass_rock_diff_1k.jpg",
+  "disp": "aerial_grass_rock_disp_1k.jpg",
+  "media": [
+   0.1694,
+   0.1216,
+   0.0261
+  ]
+ },
+ "bark_brown_02": {
+  "diff": "bark_brown_02_diff_1k.jpg",
+  "disp": "bark_brown_02_disp_1k.jpg",
+  "media": [
+   0.1239,
+   0.1013,
+   0.0605
+  ]
+ },
+ "castle_brick_01": {
+  "diff": "castle_brick_01_diff_1k.jpg",
+  "disp": "castle_brick_01_disp_1k.jpg",
+  "media": [
+   0.2566,
+   0.1981,
+   0.1238
+  ]
+ },
+ "castle_wall_varriation": {
+  "diff": "castle_wall_varriation_diff_2k.jpg",
+  "disp": "castle_wall_varriation_disp_2k.png",
+  "media": [
+   0.2629,
+   0.2283,
+   0.1593
+  ]
+ },
+ "clay_plaster": {
+  "diff": "clay_plaster_diff_1k.jpg",
+  "disp": "clay_plaster_disp_1k.jpg",
+  "media": [
+   0.1693,
+   0.1023,
+   0.045
+  ]
+ },
+ "clay_roof_tiles_02": {
+  "diff": "clay_roof_tiles_02_diff_1k.jpg",
+  "disp": "clay_roof_tiles_02_disp_1k.jpg",
+  "media": [
+   0.3083,
+   0.0853,
+   0.0262
+  ]
+ },
+ "cobblestone_floor_08": {
+  "diff": "cobblestone_floor_08_diff_1k.jpg",
+  "disp": "cobblestone_floor_08_disp_1k.jpg",
+  "media": [
+   0.2993,
+   0.2726,
+   0.2286
+  ]
+ },
+ "dark_rock": {
+  "diff": "dark_rock_diff_2k.jpg",
+  "disp": "dark_rock_disp_2k.png",
+  "media": [
+   0.0155,
+   0.0119,
+   0.0089
+  ]
+ },
+ "leafy_grass": {
+  "diff": "leafy_grass_diff_1k.jpg",
+  "disp": "leafy_grass_disp_1k.jpg",
+  "media": [
+   0.3148,
+   0.2316,
+   0.1028
+  ]
+ },
+ "medieval_wood": {
+  "diff": "medieval_wood_diff_1k.jpg",
+  "disp": "medieval_wood_disp_1k.jpg",
+  "media": [
+   0.1819,
+   0.1462,
+   0.115
+  ]
+ },
+ "monastery_stone_floor": {
+  "diff": "monastery_stone_floor_diff_2k.jpg",
+  "disp": "monastery_stone_floor_disp_2k.png",
+  "media": [
+   0.1364,
+   0.094,
+   0.0651
+  ]
+ },
+ "mossy_rock": {
+  "diff": "mossy_rock_diff_1k.jpg",
+  "disp": "mossy_rock_disp_1k.jpg",
+  "media": [
+   0.1609,
+   0.1542,
+   0.1
+  ]
+ },
+ "old_stone_wall": {
+  "diff": "old_stone_wall_diff_1k.jpg",
+  "disp": "old_stone_wall_disp_1k.jpg",
+  "media": [
+   0.248,
+   0.1889,
+   0.129
+  ]
+ },
+ "plastered_wall_04": {
+  "diff": "plastered_wall_04_diff_1k.jpg",
+  "disp": "plastered_wall_04_disp_1k.jpg",
+  "media": [
+   0.2664,
+   0.2554,
+   0.2444
+  ]
+ },
+ "reed_roof_04": {
+  "diff": "reed_roof_04_diff_1k.jpg",
+  "disp": "reed_roof_04_disp_1k.jpg",
+  "media": [
+   0.3436,
+   0.249,
+   0.1425
+  ]
+ },
+ "rock_boulder_cracked": {
+  "diff": "rock_boulder_cracked_diff_2k.jpg",
+  "disp": "rock_boulder_cracked_disp_2k.png",
+  "media": [
+   0.5108,
+   0.3056,
+   0.1673
+  ]
+ },
+ "roof_slates_02": {
+  "diff": "roof_slates_02_diff_1k.jpg",
+  "disp": "roof_slates_02_disp_1k.jpg",
+  "media": [
+   0.2885,
+   0.246,
+   0.1872
+  ]
+ },
+ "roof_tiles": {
+  "diff": "roof_tiles_diff_1k.jpg",
+  "disp": "roof_tiles_disp_1k.jpg",
+  "media": [
+   0.4325,
+   0.2774,
+   0.1589
+  ]
+ },
+ "rough_linen": {
+  "diff": "rough_linen_diff_1k.jpg",
+  "disp": "rough_linen_disp_1k.jpg",
+  "media": [
+   0.2845,
+   0.4076,
+   0.6131
+  ]
+ },
+ "rough_wood": {
+  "diff": "rough_wood_diff_2k.jpg",
+  "disp": "rough_wood_disp_2k.png",
+  "media": [
+   0.1501,
+   0.1257,
+   0.0988
+  ]
+ },
+ "rust_coarse_01": {
+  "diff": "rust_coarse_01_diff_2k.jpg",
+  "disp": "rust_coarse_01_disp_2k.png",
+  "media": [
+   0.1281,
+   0.0429,
+   0.0147
+  ]
+ },
+ "rusty_metal_02": {
+  "diff": "rusty_metal_02_diff_1k.jpg",
+  "disp": "rusty_metal_02_disp_1k.jpg",
+  "media": [
+   0.4124,
+   0.2878,
+   0.1356
+  ]
+ },
+ "stone_pathway": {
+  "diff": "stone_pathway_diff_1k.jpg",
+  "disp": "stone_pathway_disp_1k.jpg",
+  "media": [
+   0.2203,
+   0.1502,
+   0.0967
+  ]
+ },
+ "stone_wall": {
+  "diff": "stone_wall_diff_1k.jpg",
+  "disp": "stone_wall_disp_1k.jpg",
+  "media": [
+   0.3714,
+   0.2949,
+   0.2023
+  ]
+ },
+ "stony_dirt_path": {
+  "diff": "stony_dirt_path_diff_1k.jpg",
+  "disp": "stony_dirt_path_disp_1k.jpg",
+  "media": [
+   0.0717,
+   0.0416,
+   0.0218
+  ]
+ },
+ "thatch_roof_angled": {
+  "diff": "thatch_roof_angled_diff_1k.jpg",
+  "disp": "thatch_roof_angled_disp_1k.jpg",
+  "media": [
+   0.0921,
+   0.0826,
+   0.0697
+  ]
+ },
+ "weathered_planks": {
+  "diff": "weathered_planks_diff_1k.jpg",
+  "disp": "weathered_planks_disp_1k.jpg",
+  "media": [
+   0.0813,
+   0.0577,
+   0.0438
+  ]
+ },
+ "wood_plank_wall": {
+  "diff": "wood_plank_wall_diff_1k.jpg",
+  "disp": "wood_plank_wall_disp_1k.jpg",
+  "media": [
+   0.0561,
+   0.0332,
+   0.0261
+  ]
+ }
+}

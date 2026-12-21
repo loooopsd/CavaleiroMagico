@@ -1,0 +1,30 @@
+{
+  "contagens": {
+    "Pedra": 157,
+    "Passagem": 7,
+    "Pedra aparelhada": 96,
+    "Árvore": 4,
+    "Flor": 1361,
+    "CAM_colina": 1,
+    "CAM_entrada": 1,
+    "CAM_lama": 1,
+    "CAM_serenata": 1,
+    "CAM_parede": 1,
+    "CAM_pombo": 1,
+    "CAM_varanda": 1,
+    "CAM_vista": 1,
+    "CAM_piquenique": 1,
+    "CAM_despedida": 1,
+    "CAM_mirante": 1,
+    "CAM_clareira": 1,
+    "CAM_riacho": 1,
+    "CAM_trilha": 1,
+    "CAM_aerea": 1,
+    "CAM_planta": 1
+  },
+  "erros": [],
+  "trilha_min_max": [
+    0.008999824523925781,
+    0.009000062942504883
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O cavaleiro na vila · v03</title>
+<style>
+*{box-sizing:border-box} body{background:#161719;color:#f5f0e4;font:16px system-ui;margin:0 auto;padding:3vw;max-width:2200px}header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap} h1{font:normal clamp(32px,4vw,66px) Georgia,serif;letter-spacing:-.04em;margin:8px 0 22px}p{color:#d7cebf;font-size:14px}small{color:#edc489;letter-spacing:.16em;font-weight:600}main{display:grid;grid-template-columns:repeat(5,1fr);gap:1vw}a{display:block;text-decoration:none;color:inherit;cursor:zoom-in}img{width:100%;display:block}a:hover img{outline:2px solid #edc489}b{display:block;font-size:clamp(14px,1.2vw,20px);margin:.65em 0 .3em}span{display:block;font-size:13px;color:#bbbab8}section{width:min(94vw,960px);margin:54px auto}dialog{max-width:100vw;max-height:100dvh;padding:0;border:0;background:none;overflow:hidden}dialog::backdrop{background:#090909ef}dialog img{width:auto;max-width:100vw;max-height:100dvh;cursor:zoom-out}button{cursor:pointer;color:white;background:#15171dcc;border:1px solid #fff5;border-radius:50%;font:24px system-ui;position:fixed;top:48%;width:44px;height:44px;left:1vw}button+button{left:auto;right:1vw}#close{top:1vh} @media(max-width:800px){main{grid-template-columns:repeat(2,1fr);gap:24px 12px}main a:last-child{grid-column:1/-1;width:75%;margin:auto}}
+</style>
+<small>VILA MEDIEVAL　/　V03</small>
+<header><h1>O cavaleiro na praça</h1><p>Abra um print e use as setas para comparar os ângulos.</p></header>
+<main>
+<a href="v03_1.png"><img src="v03_1.png" alt="Câmera baixa perto das barracas"><b>Câmera baixa</b><span>Quadro 1 · 11° de baixo</span></a>
+<a href="v03_31.png"><img src="v03_31.png" alt="Vista mais próxima do herói no mercado"><b>Mais perto</b><span>Quadro 31 · 7° de cima</span></a>
+<a href="v03_61.png"><img src="v03_61.png" alt="Cavaleiro diante da rua principal"><b>Rua principal</b><span>Quadro 61 · 4° de cima</span></a>
+<a href="v03_91.png"><img src="v03_91.png" alt="Vista alta mostrando as pedras da praça"><b>Câmera alta</b><span>Quadro 91 · 32° de cima</span></a>
+<a href="v03_121.png"><img src="v03_121.png" alt="Câmera deslocada 90 graus em relação à vista da rua"><b>Lateral da praça</b><span>Quadro 121 · 9° de cima</span></a>
+</main>
+<section><a href="v03_vidro.png"><img src="v03_vidro.png" alt="Detalhe das três poções e dos reflexos da armadura"><b>Vidro e aço</b><span>Quadro 31 · câmera de detalhe</span></a></section>
+<dialog><img id="large" alt=""><button aria-label="Anterior">‹</button><button aria-label="Próxima">›</button><button id="close" aria-label="Fechar">×</button></dialog>
+<script>
+const all=[...document.querySelectorAll('a')],dlg=document.querySelector('dialog'),big=document.querySelector('#large'),buttons=document.querySelectorAll('button');
+let pos=0;
+function show(i){pos=(i+all.length)%all.length;big.src=all[pos].href;big.alt=all[pos].firstChild.alt;if(!dlg.open)dlg.showModal()}
+all.forEach((a,i)=>a.onclick=e=>{e.preventDefault();show(i)});
+buttons[0].onclick=()=>show(pos-1);buttons[1].onclick=()=>show(pos+1);buttons[2].onclick=big.onclick=()=>dlg.close();
+dlg.onkeydown=e=>{if(e.key==='ArrowLeft')show(pos-1);if(e.key==='ArrowRight')show(pos+1)};
+</script></html>
+

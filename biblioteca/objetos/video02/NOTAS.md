@@ -1,0 +1,4 @@
+# Objetos do vídeo 02 (slime)
+Refs: biblioteca\refs\video02_flow\obj_cozinha.png e obj_loja.png. Gerados por ferramentas\kit_interior.py: `folha_objetos()` (escala real, um objeto `OBJ_<nome>` por item na coleção OBJETOS) e `render_folha_objetos()` (prévia ampliada, não salva).
+Arquivo: objetos_video02.blend. Para usar numa cena: append do OBJ_* (ou chamar a função o_<nome>(C, M) do kit).
+Itens (28): maçã mordida, tábua com pepino e faca, tigela de sal, pão, frango no prato, ensopado com colher, garfo, caneca de estanho com espuma, caneca de madeira, jarra, vela com castiçal, cadeira, banquinho, caldeirão no fogo, saco de sal, saco derramando sal, placa SAL 3, moedas, balança, barril de sal com tampa, potes de slime na prateleira, potes de temperos, lousa no cavalete com o slime, vareta, lança, botas, meias listradas, forja com bigorna.

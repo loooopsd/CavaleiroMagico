@@ -1,0 +1,7 @@
+﻿.secrets/
+*.pyc
+__pycache__/
+*.log
+*.mp4
+*.mp3
+*.wav

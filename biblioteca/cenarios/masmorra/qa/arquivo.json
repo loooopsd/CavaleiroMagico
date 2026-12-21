@@ -1,0 +1,70 @@
+{
+  "cena": "Galerias da Coroa",
+  "objetos": 2405,
+  "kit": 57,
+  "imagens_ausentes": [],
+  "textos": [
+    "Vistas e fechamento.py"
+  ],
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "sombras": "2048",
+  "peso": {
+    "engine": "BLENDER_EEVEE",
+    "res": [
+      1080,
+      1920
+    ],
+    "samples": 4096,
+    "bounces": 12,
+    "denoise": true,
+    "persistent": true,
+    "motion_blur": false,
+    "instancias": 1997,
+    "triangulos_M": 11.17,
+    "top": [
+      [
+        "fir_tree_01_a_LOD",
+        3.6
+      ],
+      [
+        "KIT_masmorra_pilha",
+        3.53
+      ],
+      [
+        "KIT_masmorra_parede",
+        1.26
+      ],
+      [
+        "boulder_01_LOD",
+        0.93
+      ],
+      [
+        "shrub_01_i_LOD",
+        0.42
+      ],
+      [
+        "KIT_masmorra_estante",
+        0.31
+      ],
+      [
+        "rock_moss_set_01_rock",
+        0.24
+      ],
+      [
+        "KIT_masmorra_arco",
+        0.16
+      ]
+    ],
+    "texturas": 54,
+    "tex_MB_aprox": 508,
+    "luzes": 314,
+    "mat_volume": [],
+    "mat_vidro": [],
+    "mat_displacement": 3,
+    "obj_emissivos": 125
+  }
+}

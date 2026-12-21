@@ -1,0 +1,261 @@
+{
+  "parcial": false,
+  "areas": 24,
+  "portas": 26,
+  "cameras": [
+    "CAM_v3_corredor_tochas",
+    "CAM_corredor_tochas",
+    "CAM_v3_fuga",
+    "CAM_corredor_fuga",
+    "CAM_v3_pedra_frente",
+    "CAM_v3_pedra_lateral",
+    "CAM_corredor_pedra",
+    "CAM_v3_dardos_lateral",
+    "CAM_corredor_dardos",
+    "CAM_sala_fecha",
+    "CAM_v3_sala_fecha_cima",
+    "CAM_v3_trava_macro",
+    "CAM_v3_alavanca",
+    "CAM_escada_1",
+    "CAM_escada_2",
+    "CAM_escada_espiral",
+    "CAM_entrada",
+    "CAM_v3_saida",
+    "CAM_vestibulo",
+    "CAM_sala_bau",
+    "CAM_v3_sala_bau",
+    "CAM_sala_piso_falso",
+    "CAM_v3_piso_cima",
+    "CAM_v3_espetos_macro",
+    "CAM_salao_tesouro",
+    "CAM_v3_tesouro_zoomout",
+    "CAM_hub_central",
+    "CAM_celas",
+    "CAM_biblioteca_arquivo",
+    "CAM_refeitorio_goblin",
+    "CAM_forja_anao",
+    "CAM_cripta",
+    "CAM_sala_ritual",
+    "CAM_cisterna",
+    "CAM_esgoto_gruta",
+    "CAM_trono_chefao",
+    "CAM_trono_detalhe",
+    "CAM_armazem_tesouro_menor"
+  ],
+  "raios_pista": 3654,
+  "erros": [],
+  "apoios_no_piso": 396,
+  "pilhas": 109,
+  "moedas_base": 17767,
+  "abertura_entre_blocos_m": 1.23,
+  "posicoes_fecho": 41,
+  "furos": 12,
+  "encaixes": 7,
+  "porta": {
+    "bloqueios_fechada": 3,
+    "bloqueios_aberta": 0
+  },
+  "raios_portas": 225,
+  "raios_bau_pedestal_recolhido": 192,
+  "luz": {
+    "colunas": [
+      "L*",
+      "saturacao_pct",
+      "L_menor_25_pct"
+    ],
+    "medicoes": {
+      "v3_corredor_tochas": [
+        49.15,
+        47.22,
+        8.86
+      ],
+      "v3_sala_bau": [
+        49.73,
+        49.48,
+        23.21
+      ],
+      "v3_fuga": [
+        48.96,
+        46.68,
+        9.98
+      ],
+      "v3_piso_cima": [
+        48.83,
+        45.88,
+        10.9
+      ],
+      "v3_espetos_macro": [
+        48.81,
+        45.78,
+        6.45
+      ],
+      "v3_pedra_frente": [
+        48.62,
+        45.24,
+        7.73
+      ],
+      "v3_pedra_lateral": [
+        48.21,
+        46.74,
+        7.77
+      ],
+      "v3_sala_fecha_cima": [
+        52.98,
+        47.56,
+        4.17
+      ],
+      "v3_trava_macro": [
+        49.77,
+        45.92,
+        19.08
+      ],
+      "v3_alavanca": [
+        50.02,
+        46.76,
+        16.8
+      ],
+      "v3_dardos_lateral": [
+        49.12,
+        46.65,
+        13.49
+      ],
+      "v3_tesouro_zoomout": [
+        52.23,
+        51.77,
+        24.28
+      ],
+      "v3_saida": [
+        63.28,
+        50.43,
+        8.68
+      ],
+      "entrada": [
+        66.39,
+        49.37,
+        8.03
+      ],
+      "vestibulo": [
+        49.32,
+        44.12,
+        14.87
+      ],
+      "escada_1": [
+        48.07,
+        50.89,
+        2.85
+      ],
+      "corredor_tochas": [
+        48.66,
+        47.18,
+        6.17
+      ],
+      "sala_bau": [
+        49.84,
+        53.19,
+        20.56
+      ],
+      "corredor_fuga": [
+        49.57,
+        47.3,
+        8.36
+      ],
+      "sala_piso_falso": [
+        51.18,
+        49.14,
+        24.17
+      ],
+      "corredor_pedra": [
+        48.21,
+        45.32,
+        9.68
+      ],
+      "sala_fecha": [
+        49.89,
+        46.51,
+        17.3
+      ],
+      "corredor_dardos": [
+        49.14,
+        47.14,
+        7.39
+      ],
+      "salao_tesouro": [
+        52.21,
+        46.97,
+        18.42
+      ],
+      "hub_central": [
+        51.41,
+        50.26,
+        15.79
+      ],
+      "celas": [
+        50.28,
+        46.35,
+        18.39
+      ],
+      "biblioteca_arquivo": [
+        50.97,
+        50.14,
+        22.48
+      ],
+      "refeitorio_goblin": [
+        48.44,
+        47.69,
+        18.49
+      ],
+      "forja_anao": [
+        51.75,
+        50.32,
+        15.87
+      ],
+      "escada_2": [
+        48.23,
+        50.35,
+        2.19
+      ],
+      "escada_espiral": [
+        49.64,
+        52.9,
+        18.74
+      ],
+      "cripta": [
+        48.0,
+        46.52,
+        18.48
+      ],
+      "sala_ritual": [
+        48.7,
+        46.32,
+        15.75
+      ],
+      "cisterna": [
+        48.36,
+        43.62,
+        11.6
+      ],
+      "esgoto_gruta": [
+        50.96,
+        52.06,
+        19.63
+      ],
+      "trono_chefao": [
+        52.74,
+        48.51,
+        18.61
+      ],
+      "armazem_tesouro_menor": [
+        50.33,
+        46.87,
+        21.61
+      ],
+      "trono_detalhe": [
+        48.6,
+        46.54,
+        24.47
+      ]
+    },
+    "fora_das_metas": []
+  },
+  "tempo_s": 138.06
+}

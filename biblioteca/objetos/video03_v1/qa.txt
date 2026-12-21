@@ -1,0 +1,17 @@
+00:02.235  blend            | Read blend: "D:\medieval\biblioteca\objetos\video03_v1\video03_assets_v02.blend"
+00:02.328  reports          | WARNING Library file, loading empty scene
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+CENAS ['Video03 | Acervo', 'Video03 | Salao mimico']
+FALTAS []
+IMAGENS 18
+RIGS 4 ESPETOS 7 DARDOS 12
+ATIVA Video03 | Acervo Quarteto 206
+Quarteto 206
+Acessorios 102
+Armadilhas 146
+Pedra e gelo 160
+Bau 104
+Tesouro 2782
+FIM
+
+Blender quit

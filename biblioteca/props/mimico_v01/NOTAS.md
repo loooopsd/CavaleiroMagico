@@ -1,0 +1,2 @@
+# Baú-mímico v01
+Ref. [Flow](../../refs/video03_flow/mimico.png). Anexar a coleção BAU_MIMICO. CTRL_Bau move o conjunto. Rotação X local de CTRL_Tampa de 0 a -1,05 rad. Drivers de escala revelam boca e presas. CTRL_Lingua permite ajustar a pose. Previews em modo sólido. modelar.py recria a cena no Blender aberto em arquivo limpo. Pendente revisar a escala intermediária da boca e a mordida no escudo antes de animar.

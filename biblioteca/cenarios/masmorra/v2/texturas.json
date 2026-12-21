@@ -1,0 +1,214 @@
+{
+  "mas_rubi": [
+    "rock_boulder_cracked_disp_2k.png"
+  ],
+  "mas_poeira": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "fern_02": [
+    "fern_02_nor_gl.png",
+    "fern_02_alpha.png",
+    "fern_02_diff.png",
+    "fern_02_rough.png"
+  ],
+  "k_pano_livro4": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_pano_livro3": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "fir_tree_01_bark": [
+    "fir_tree_01_bark_diff.png",
+    "fir_tree_01_bark_rough.png",
+    "fir_tree_01_bark_nor_gl.png",
+    "fir_tree_01_bark_disp.png"
+  ],
+  "k_pedra_base": [
+    "old_stone_wall_diff_1k.jpg",
+    "old_stone_wall_disp_1k.jpg"
+  ],
+  "ki_latao": [
+    "rusty_metal_02_disp_1k.jpg"
+  ],
+  "ki_ouro": [
+    "rusty_metal_02_disp_1k.jpg"
+  ],
+  "k_saco_juta": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_pao_ensopado": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "k_placa_escudo": [
+    "medieval_wood_disp_1k.jpg"
+  ],
+  "ki_brasa": [
+    "dark_rock_disp_2k.png"
+  ],
+  "k_ceramica": [
+    "clay_plaster_diff_1k.jpg",
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "k_pano_livro6": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "fir_tree_01_dead_branches": [
+    "fir_tree_01_bark_diff.png",
+    "fir_tree_01_bark_nor_gl.png",
+    "fir_tree_01_bark_rough.png",
+    "fir_tree_01_bark_disp.png"
+  ],
+  "k_madeira": [
+    "wood_plank_wall_diff_1k.jpg",
+    "wood_plank_wall_disp_1k.jpg"
+  ],
+  "ki_ceramica_bco": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "ki_aco": [
+    "rusty_metal_02_disp_1k.jpg"
+  ],
+  "mas_ciano": [
+    "rock_boulder_cracked_disp_2k.png"
+  ],
+  "k_pedra_cinza": [
+    "castle_brick_01_diff_1k.jpg",
+    "castle_brick_01_disp_1k.jpg"
+  ],
+  "k_pano_livro1": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_globo": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "ki_espuma": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "boulder_01": [
+    "boulder_01_diff.png",
+    "boulder_01_rough.png",
+    "boulder_01_nor_gl.png"
+  ],
+  "k_pano_livro0": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "fir_tree_01_trunk_a": [
+    "fir_tree_01_bark_diff.png",
+    "fir_tree_01_bark_rough.png",
+    "fir_tree_01_bark_nor_gl.png",
+    "fir_tree_01_bark_disp.png",
+    "fir_tree_01_trunk_a_diff.png",
+    "fir_tree_01_trunk_a_nor_gl.png",
+    "fir_tree_01_trunk_a_rough.png"
+  ],
+  "k_grama": [
+    "leafy_grass_diff_1k.jpg",
+    "leafy_grass_disp_1k.jpg"
+  ],
+  "mas_sombra": [
+    "dark_rock_disp_2k.png"
+  ],
+  "k_terra": [
+    "stony_dirt_path_diff_1k.jpg",
+    "stony_dirt_path_disp_1k.jpg"
+  ],
+  "ki_cera": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "fir_tree_01_twig": [
+    "fir_tree_01_twig_alpha.png",
+    "fir_tree_01_twig_nor_gl.png",
+    "fir_tree_01_twig_rough.png",
+    "fir_tree_01_twig_diff.png",
+    "fir_tree_01_twig_mask.png"
+  ],
+  "mas_runa": [
+    "old_stone_wall_disp_1k.jpg"
+  ],
+  "k_pedra_lisa": [
+    "stone_pathway_diff_1k.jpg",
+    "stone_pathway_disp_1k.jpg"
+  ],
+  "mas_ouro_cunhado": [
+    "rusty_metal_02_disp_1k.jpg"
+  ],
+  "rock_moss_set_01": [
+    "rock_moss_set_01_diff.png",
+    "rock_moss_set_01_rough.png",
+    "rock_moss_set_01_nor_gl.png"
+  ],
+  "k_pano_livro5": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_ferro": [
+    "rusty_metal_02_diff_1k.jpg",
+    "rusty_metal_02_disp_1k.jpg"
+  ],
+  "mas_brasa": [
+    "dark_rock_disp_2k.png"
+  ],
+  "mas_esmeralda": [
+    "rock_boulder_cracked_disp_2k.png"
+  ],
+  "k_pergaminho_papel": [
+    "rough_linen_disp_1k.jpg"
+  ],
+  "ki_teia": [
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_pano_tapete": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "mas_violeta": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "mas_osso": [
+    "clay_plaster_disp_1k.jpg"
+  ],
+  "k_pedra_int": [
+    "old_stone_wall_diff_1k.jpg",
+    "old_stone_wall_disp_1k.jpg"
+  ],
+  "k_madeira_cl": [
+    "weathered_planks_diff_1k.jpg",
+    "weathered_planks_disp_1k.jpg"
+  ],
+  "k_pedra_piso": [
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.png"
+  ],
+  "k_madeira_escura": [
+    "medieval_wood_diff_1k.jpg",
+    "medieval_wood_disp_1k.jpg"
+  ],
+  "k_pano_tapete_verm": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_saco_corda": [
+    "rough_linen_disp_1k.jpg"
+  ],
+  "k_pano_livro2": [
+    "rough_linen_diff_1k.jpg",
+    "rough_linen_disp_1k.jpg"
+  ],
+  "shrub_01": [
+    "shrub_01_rough.png",
+    "shrub_01_nor_gl.png",
+    "shrub_01_alpha.png",
+    "shrub_01_disp.png",
+    "shrub_01_diff.png"
+  ],
+  "k_tronco": [
+    "bark_brown_02_diff_1k.jpg",
+    "bark_brown_02_disp_1k.jpg"
+  ]
+}

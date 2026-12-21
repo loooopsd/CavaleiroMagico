@@ -1,0 +1,11 @@
+# Dragão Rei (2.5D) — v1 (2026-12-09)
+- Ref aprovada: `ref.jpg` = opção 3 do Flow (`refs_flow_v1\`, prompt em `PROMPT_REF.md`). Estilo 2D (escolha do usuário).
+- Gerador: `ferramentas\build_dragao.py` (usa helpers do build_heroi: mk3d, tinta, face_part). Todos os objetos com prefixo `DR_` (evita colisão com nomes do herói!).
+- Arquivo: `covil_com_dragao.blend` (covil v2 + herói + dragão). Still: `cenarios\covil_dragao_rei\still_dragao_heroi_v1.png`; expressões: `expressoes_v1.jpg`; comparação: `ref_vs_still_v1.jpg`.
+- Escala: 5,5 m sentado (chifre→pés), S = 5.5/475 m/px, origem entre os pés (px 420,850). Herói 1,865 m.
+- Coleções: DRAGAO > DRAGAO_corpo, DRAGAO_rosto; rig `DRAGAO_rig` (ossos raiz, corpo, pescoco, cabeca, asa.R/L, braco.R/L, cauda), Locked Track p/ câmera.
+- Materiais: escamas (Voronoi em telha + borda funda + coat), barriga em placas chevron com rachaduras de fogo (node `brilho`), membrana translúcida, chifre com anéis, garra.
+- `rig['respirar']` 0..1 → infla corpo/barriga (shape key `inflar`) e acende as rachaduras (driver no node `brilho`).
+- `set_expressao(nome)`: bravo (Basis), dor, surpreso, sono, ofegante, careta, neutro.
+- No covil: `no_covil(loc=(1.3, 6.3, 0.7))` + monte `ouro_dragao` + luzes `luz_dragao_quente/fria`.
+- Pendente: cauda rígida (sem pesos por osso); boca aberta sem dentes/fogo internos; pose mais dinâmica (agachado como na ref).

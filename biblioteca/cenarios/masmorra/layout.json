@@ -1,0 +1,731 @@
+{
+  "grade_m": 4,
+  "salas": {
+    "entrada": {
+      "nome": "Portal da encosta",
+      "nivel": 0,
+      "centro": [
+        -36,
+        0
+      ],
+      "dim": [
+        16,
+        16,
+        8
+      ],
+      "z": 0,
+      "z_final": 0
+    },
+    "vestibulo": {
+      "nome": "Vestíbulo",
+      "nivel": 0,
+      "centro": [
+        -22,
+        0
+      ],
+      "dim": [
+        12,
+        16,
+        6
+      ],
+      "z": 0,
+      "z_final": 0
+    },
+    "escada_1": {
+      "nome": "Descida da guarda",
+      "nivel": 0,
+      "centro": [
+        -8,
+        0
+      ],
+      "dim": [
+        16,
+        4,
+        5
+      ],
+      "z": 0,
+      "z_final": -8
+    },
+    "corredor_tochas": {
+      "nome": "Galeria das tochas",
+      "nivel": 1,
+      "centro": [
+        16,
+        0
+      ],
+      "dim": [
+        32,
+        3.2,
+        3.8
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "sala_bau": {
+      "nome": "Câmara do baú",
+      "nivel": 1,
+      "centro": [
+        40,
+        0
+      ],
+      "dim": [
+        16,
+        16,
+        7
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "corredor_fuga": {
+      "nome": "Passagem de fuga",
+      "nivel": 1,
+      "centro": [
+        60,
+        0
+      ],
+      "dim": [
+        24,
+        3.2,
+        3.8
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "sala_piso_falso": {
+      "nome": "Piso falso",
+      "nivel": 1,
+      "centro": [
+        78,
+        0
+      ],
+      "dim": [
+        12,
+        12,
+        8
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "corredor_pedra": {
+      "nome": "Rampa da pedra",
+      "nivel": 1,
+      "centro": [
+        110,
+        0
+      ],
+      "dim": [
+        52,
+        4.4,
+        5
+      ],
+      "z": -8,
+      "z_final": -11.6
+    },
+    "sala_fecha": {
+      "nome": "Câmara das runas",
+      "nivel": 1,
+      "centro": [
+        140,
+        0
+      ],
+      "dim": [
+        8,
+        8,
+        5
+      ],
+      "z": -11.6,
+      "z_final": -11.6
+    },
+    "corredor_dardos": {
+      "nome": "Galeria dos dardos",
+      "nivel": 1,
+      "centro": [
+        160,
+        0
+      ],
+      "dim": [
+        32,
+        2.4,
+        3.4
+      ],
+      "z": -11.6,
+      "z_final": -11.6
+    },
+    "salao_tesouro": {
+      "nome": "Grande tesouro",
+      "nivel": 1,
+      "centro": [
+        196,
+        0
+      ],
+      "dim": [
+        40,
+        40,
+        25
+      ],
+      "z": -11.6,
+      "z_final": -11.6
+    },
+    "hub_central": {
+      "nome": "Rotunda",
+      "nivel": 1,
+      "centro": [
+        40,
+        16
+      ],
+      "dim": [
+        16,
+        16,
+        8
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "celas": {
+      "nome": "Celas",
+      "nivel": 1,
+      "centro": [
+        20,
+        16
+      ],
+      "dim": [
+        24,
+        16,
+        5
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "biblioteca_arquivo": {
+      "nome": "Arquivo",
+      "nivel": 1,
+      "centro": [
+        56,
+        16
+      ],
+      "dim": [
+        16,
+        16,
+        7
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "refeitorio_goblin": {
+      "nome": "Refeitório goblin",
+      "nivel": 1,
+      "centro": [
+        40,
+        32
+      ],
+      "dim": [
+        16,
+        16,
+        6
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "forja_anao": {
+      "nome": "Forja anã",
+      "nivel": 1,
+      "centro": [
+        56,
+        32
+      ],
+      "dim": [
+        16,
+        16,
+        7
+      ],
+      "z": -8,
+      "z_final": -8
+    },
+    "escada_2": {
+      "nome": "Degraus da cripta",
+      "nivel": 1,
+      "centro": [
+        40,
+        52
+      ],
+      "dim": [
+        4,
+        24,
+        5
+      ],
+      "z": -8,
+      "z_final": -20
+    },
+    "escada_espiral": {
+      "nome": "Espiral do arquivo",
+      "nivel": 1,
+      "centro": [
+        72,
+        16
+      ],
+      "dim": [
+        16,
+        16,
+        6
+      ],
+      "z": -8,
+      "z_final": -20
+    },
+    "cripta": {
+      "nome": "Cripta",
+      "nivel": 2,
+      "centro": [
+        40,
+        72
+      ],
+      "dim": [
+        16,
+        16,
+        7
+      ],
+      "z": -20,
+      "z_final": -20
+    },
+    "sala_ritual": {
+      "nome": "Altar ritual",
+      "nivel": 2,
+      "centro": [
+        56,
+        72
+      ],
+      "dim": [
+        16,
+        16,
+        7
+      ],
+      "z": -20,
+      "z_final": -20
+    },
+    "cisterna": {
+      "nome": "Cisterna",
+      "nivel": 2,
+      "centro": [
+        72,
+        72
+      ],
+      "dim": [
+        16,
+        16,
+        8
+      ],
+      "z": -20,
+      "z_final": -20
+    },
+    "esgoto_gruta": {
+      "nome": "Gruta do esgoto",
+      "nivel": 2,
+      "centro": [
+        72,
+        44
+      ],
+      "dim": [
+        16,
+        40,
+        7
+      ],
+      "z": -20,
+      "z_final": -20
+    },
+    "trono_chefao": {
+      "nome": "Trono",
+      "nivel": 2,
+      "centro": [
+        96,
+        72
+      ],
+      "dim": [
+        32,
+        24,
+        14
+      ],
+      "z": -20,
+      "z_final": -20
+    },
+    "armazem_tesouro_menor": {
+      "nome": "Depósito",
+      "nivel": 2,
+      "centro": [
+        56,
+        56
+      ],
+      "dim": [
+        16,
+        16,
+        6
+      ],
+      "z": -20,
+      "z_final": -20
+    }
+  },
+  "portas": [
+    {
+      "de": "entrada",
+      "para": "vestibulo",
+      "xyz": [
+        -28,
+        0,
+        0
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "vestibulo",
+      "para": "escada_1",
+      "xyz": [
+        -16,
+        0,
+        0
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "escada_1",
+      "para": "corredor_tochas",
+      "xyz": [
+        0,
+        0,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "corredor_tochas",
+      "para": "sala_bau",
+      "xyz": [
+        32,
+        0,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_bau",
+      "para": "corredor_fuga",
+      "xyz": [
+        48,
+        0,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "corredor_fuga",
+      "para": "sala_piso_falso",
+      "xyz": [
+        72,
+        0,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_piso_falso",
+      "para": "corredor_pedra",
+      "xyz": [
+        84,
+        0,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "corredor_pedra",
+      "para": "sala_fecha",
+      "xyz": [
+        136,
+        0,
+        -11.6
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_fecha",
+      "para": "corredor_dardos",
+      "xyz": [
+        144,
+        0,
+        -11.6
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "corredor_dardos",
+      "para": "salao_tesouro",
+      "xyz": [
+        176,
+        0,
+        -11.6
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_bau",
+      "para": "hub_central",
+      "xyz": [
+        40,
+        8,
+        -8
+      ],
+      "vao": [
+        3.2,
+        3.4
+      ]
+    },
+    {
+      "de": "hub_central",
+      "para": "celas",
+      "xyz": [
+        32,
+        16,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "hub_central",
+      "para": "biblioteca_arquivo",
+      "xyz": [
+        48,
+        16,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "hub_central",
+      "para": "refeitorio_goblin",
+      "xyz": [
+        40,
+        24,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "refeitorio_goblin",
+      "para": "forja_anao",
+      "xyz": [
+        48,
+        32,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "biblioteca_arquivo",
+      "para": "forja_anao",
+      "xyz": [
+        56,
+        24,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "refeitorio_goblin",
+      "para": "escada_2",
+      "xyz": [
+        40,
+        40,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "biblioteca_arquivo",
+      "para": "escada_espiral",
+      "xyz": [
+        64,
+        16,
+        -8
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "escada_2",
+      "para": "cripta",
+      "xyz": [
+        40,
+        64,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "escada_espiral",
+      "para": "esgoto_gruta",
+      "xyz": [
+        72,
+        24,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "cripta",
+      "para": "sala_ritual",
+      "xyz": [
+        48,
+        72,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_ritual",
+      "para": "cisterna",
+      "xyz": [
+        64,
+        72,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "cisterna",
+      "para": "esgoto_gruta",
+      "xyz": [
+        72,
+        64,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "cisterna",
+      "para": "trono_chefao",
+      "xyz": [
+        80,
+        72,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "sala_ritual",
+      "para": "armazem_tesouro_menor",
+      "xyz": [
+        56,
+        64,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    },
+    {
+      "de": "armazem_tesouro_menor",
+      "para": "esgoto_gruta",
+      "xyz": [
+        64,
+        56,
+        -20
+      ],
+      "vao": [
+        2.4,
+        3.4
+      ]
+    }
+  ],
+  "rota": [
+    "entrada",
+    "vestibulo",
+    "escada_1",
+    "corredor_tochas",
+    "sala_bau",
+    "corredor_fuga",
+    "sala_piso_falso",
+    "corredor_pedra",
+    "sala_fecha",
+    "corredor_dardos",
+    "salao_tesouro"
+  ],
+  "retorno": [
+    "salao_tesouro",
+    "corredor_dardos",
+    "sala_fecha",
+    "corredor_pedra",
+    "sala_piso_falso",
+    "corredor_fuga",
+    "sala_bau",
+    "corredor_tochas",
+    "escada_1",
+    "vestibulo",
+    "entrada"
+  ]
+}
